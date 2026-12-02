@@ -7,6 +7,7 @@ import styles from "./about.module.css";
 export const metadata: Metadata = {
   title: "About SecureVault | Private Password Security",
   description: "Learn why SecureVault was created and how its local-first approach makes private password storage simple, clear and accessible.",
+  alternates: { canonical: "/about" },
 };
 
 const principles = [

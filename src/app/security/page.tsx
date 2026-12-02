@@ -7,6 +7,7 @@ import styles from "./security.module.css";
 export const metadata: Metadata = {
   title: "SecureVault Security | How Your Vault Is Protected",
   description: "Learn how SecureVault uses local encryption, secure key derivation and browser storage to protect passwords and private vault information.",
+  alternates: { canonical: "/security" },
 };
 
 const howItWorks = [

@@ -20,6 +20,7 @@ export async function generateMetadata({ params }: PageProps<"/blog/[slug]">): P
   return {
     title: post.seoTitle,
     description: post.summary,
+    alternates: { canonical: `/blog/${post.slug}` },
     openGraph: post.featuredImage ? { title: post.seoTitle, description: post.summary, images: [post.featuredImage.src] } : undefined,
   };
 }

@@ -6,10 +6,17 @@ import SiteHeader from "@/components/website/site-header";
 import { getPublishedPosts, type BlogImage, type BlogPost } from "@/content/blog-posts";
 import styles from "./blog.module.css";
 
-export const metadata: Metadata = {
-  title: "Password Security Guides | SecureVault Blog",
-  description: "Clear, practical guides about strong passwords, password managers, online privacy and staying safe online.",
-};
+export async function generateMetadata({ searchParams }: PageProps<"/blog">): Promise<Metadata> {
+  const query = await searchParams;
+  const hasQueryParameters = Object.keys(query).length > 0;
+
+  return {
+    title: "Password Security Guides | SecureVault Blog",
+    description: "Clear, practical guides about strong passwords, password managers, online privacy and staying safe online.",
+    alternates: { canonical: "/blog" },
+    robots: hasQueryParameters ? { index: false, follow: true } : undefined,
+  };
+}
 
 export const instant = false;
 const postsPerPage = 6;

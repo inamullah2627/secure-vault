@@ -7,6 +7,7 @@ import styles from "../legal.module.css";
 export const metadata: Metadata = {
   title: "Privacy Policy | SecureVault",
   description: "Read how SecureVault handles local vault data, website information, cookies, advertising services and your privacy choices.",
+  alternates: { canonical: "/privacy-policy" },
 };
 
 const sections = [

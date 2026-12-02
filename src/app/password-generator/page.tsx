@@ -8,6 +8,7 @@ import styles from "./password-generator.module.css";
 export const metadata: Metadata = {
   title: "Free Secure Password Generator | SecureVault",
   description: "Create a strong random password for free. Choose the length and character types, then copy it securely from your browser.",
+  alternates: { canonical: "/password-generator" },
 };
 
 const tips = [

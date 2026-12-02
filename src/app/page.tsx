@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   title: "SecureVault | Private Offline Password Manager",
   description:
     "Store passwords, bank details, and private notes in an encrypted vault that stays on your device.",
+  alternates: { canonical: "/" },
 };
 
 const steps = [
