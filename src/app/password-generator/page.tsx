@@ -6,6 +6,7 @@ import SiteFooter from "@/components/website/site-footer";
 import SiteHeader from "@/components/website/site-header";
 import { createSocialMetadata } from "@/lib/metadata";
 import { faqStructuredData } from "@/lib/structured-data";
+import guideStyles from "./guide-card.module.css";
 import styles from "./password-generator.module.css";
 
 export const metadata: Metadata = {
@@ -27,9 +28,9 @@ const tips = [
 ];
 
 const guides = [
-  ["How to create a strong password", "Nine practical tips for stronger, more secure logins."],
-  ["What is a password manager?", "Learn how an encrypted vault stores and organizes your passwords."],
-  ["Password security guide", "Protect your most important accounts in the right order."],
+  ["How to create a strong password", "Nine practical tips for stronger, more secure logins.", "/blog/how-to-create-a-strong-password"],
+  ["What is a password manager?", "Learn how an encrypted vault stores and organizes your passwords.", "/blog/what-is-a-password-manager"],
+  ["Password security guide", "Protect your most important accounts in the right order.", "/blog/password-security-guide"],
 ];
 
 const faqs = [
@@ -40,13 +41,17 @@ const faqs = [
   ["Can I use the same generated password twice?", "No. Generate a fresh password for every account so a breach on one website cannot unlock another."],
 ];
 
-function InfoCard({ title, body }: { title: string; body: string }) {
-  return (
-    <article className={styles.infoCard}>
+function InfoCard({ title, body, href }: { title: string; body: string; href?: string }) {
+  const content = (
+    <>
       <h3>{title}</h3>
       <p>{body}</p>
-    </article>
+    </>
   );
+
+  return href
+    ? <Link className={`${styles.infoCard} ${guideStyles.linkCard}`} href={href}>{content}</Link>
+    : <article className={styles.infoCard}>{content}</article>;
 }
 
 export default function PasswordGeneratorPage() {
@@ -94,7 +99,7 @@ export default function PasswordGeneratorPage() {
           <div className={styles.container}>
             <h2>Learn more about password security</h2>
             <div className={styles.threeColumnGrid}>
-              {guides.map(([title, body]) => <InfoCard key={title} title={title} body={body} />)}
+              {guides.map(([title, body, href]) => <InfoCard key={title} title={title} body={body} href={href} />)}
             </div>
           </div>
         </section>
