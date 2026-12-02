@@ -2,10 +2,12 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import JsonLd from "@/components/website/json-ld";
 import SiteFooter from "@/components/website/site-footer";
 import SiteHeader from "@/components/website/site-header";
 import { getPublishedPost, getPublishedPosts, type BlogImage } from "@/content/blog-posts";
 import { createSocialMetadata } from "@/lib/metadata";
+import { articleStructuredData, faqStructuredData } from "@/lib/structured-data";
 import styles from "../how-to-create-a-strong-password/article.module.css";
 
 export const instant = false;
@@ -48,6 +50,8 @@ export default async function BlogArticlePage({ params }: PageProps<"/blog/[slug
 
   return (
     <div className={styles.site}>
+      <JsonLd data={articleStructuredData(post)} />
+      <JsonLd data={faqStructuredData(post.faqs)} />
       <SiteHeader active="/blog" />
       <nav className={`${styles.container} ${styles.breadcrumb}`} aria-label="Breadcrumb">
         <Link href="/">Home</Link><span aria-hidden="true">/</span><Link href="/blog">Blog</Link><span aria-hidden="true">/</span><span aria-current="page">{post.title}</span>

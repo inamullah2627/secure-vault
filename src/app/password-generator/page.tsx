@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import JsonLd from "@/components/website/json-ld";
 import PasswordGeneratorTool from "@/components/website/password-generator-tool";
 import SiteFooter from "@/components/website/site-footer";
 import SiteHeader from "@/components/website/site-header";
 import { createSocialMetadata } from "@/lib/metadata";
+import { faqStructuredData } from "@/lib/structured-data";
 import styles from "./password-generator.module.css";
 
 export const metadata: Metadata = {
@@ -50,6 +52,7 @@ function InfoCard({ title, body }: { title: string; body: string }) {
 export default function PasswordGeneratorPage() {
   return (
     <div className={styles.site}>
+      <JsonLd data={faqStructuredData(faqs)} />
       <SiteHeader active="/password-generator" />
       <nav className={`${styles.container} ${styles.breadcrumb}`} aria-label="Breadcrumb">
         <Link href="/">Home</Link><span aria-hidden="true">/</span><span aria-current="page">Password Generator</span>

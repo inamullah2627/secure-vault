@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import JsonLd from "@/components/website/json-ld";
 import SiteFooter from "@/components/website/site-footer";
 import SiteHeader from "@/components/website/site-header";
 import { getPublishedPosts, type BlogImage, type BlogPost } from "@/content/blog-posts";
 import { createSocialMetadata } from "@/lib/metadata";
+import { blogStructuredData } from "@/lib/structured-data";
 import styles from "./blog.module.css";
 
 export async function generateMetadata({ searchParams }: PageProps<"/blog">): Promise<Metadata> {
@@ -69,6 +71,7 @@ export default async function BlogPage({ searchParams }: PageProps<"/blog">) {
 
   return (
     <div className={styles.site}>
+      <JsonLd data={blogStructuredData(publishedPosts)} />
       <SiteHeader active="/blog" />
       <nav className={`${styles.container} ${styles.breadcrumb}`} aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><span aria-current="page">Blog</span></nav>
 

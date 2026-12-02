@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import JsonLd from "@/components/website/json-ld";
 import SiteFooter from "@/components/website/site-footer";
 import SiteHeader from "@/components/website/site-header";
 import { createSocialMetadata } from "@/lib/metadata";
+import { faqStructuredData, homeStructuredData } from "@/lib/structured-data";
 import styles from "./home.module.css";
 
 export const metadata: Metadata = {
@@ -98,6 +100,8 @@ function VaultPreview() {
 export default function Home() {
   return (
     <div className={styles.site}>
+      <JsonLd data={homeStructuredData()} />
+      <JsonLd data={faqStructuredData(faqs)} />
       <SiteHeader />
       <main>
         <section className={styles.hero}>
