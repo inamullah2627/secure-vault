@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { redirect } from "next/navigation";
+import { notFound } from "next/navigation";
 import SiteFooter from "@/components/website/site-footer";
 import SiteHeader from "@/components/website/site-header";
 import { getPublishedPost, getPublishedPosts, type BlogImage } from "@/content/blog-posts";
@@ -31,7 +31,7 @@ function ResponsiveImage({ image, placeholder, priority = false }: { image?: Blo
 export default async function BlogArticlePage({ params }: PageProps<"/blog/[slug]">) {
   const { slug } = await params;
   const post = getPublishedPost(slug);
-  if (!post) redirect("/404");
+  if (!post) notFound();
 
   const popularPosts = getPublishedPosts().filter((item) => item.slug !== post.slug).slice(0, 3);
   const toc = [...post.sections.map(({ title, id }) => ({ title, id })), { title: "Frequently asked questions", id: "frequently-asked-questions" }];

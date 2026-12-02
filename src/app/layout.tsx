@@ -13,6 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://secure-vault-password-notes.vercel.app"),
   applicationName: "SecureVault",
   title: "SecureVault | Private password manager",
   description: "Your private, offline password and information vault.",
