@@ -2,12 +2,18 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import SiteFooter from "@/components/website/site-footer";
 import SiteHeader from "@/components/website/site-header";
+import { createSocialMetadata } from "@/lib/metadata";
 import styles from "./about.module.css";
 
 export const metadata: Metadata = {
   title: "About SecureVault | Private Password Security",
   description: "Learn why SecureVault was created and how its local-first approach makes private password storage simple, clear and accessible.",
   alternates: { canonical: "/about" },
+  ...createSocialMetadata({
+    title: "About SecureVault | Private Password Security",
+    description: "Learn why SecureVault was created and how its local-first approach makes private password storage simple, clear and accessible.",
+    path: "/about",
+  }),
 };
 
 const principles = [

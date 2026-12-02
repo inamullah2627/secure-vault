@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import SiteFooter from "@/components/website/site-footer";
 import SiteHeader from "@/components/website/site-header";
+import { createSocialMetadata } from "@/lib/metadata";
 import styles from "./home.module.css";
 
 export const metadata: Metadata = {
@@ -9,6 +10,11 @@ export const metadata: Metadata = {
   description:
     "Store passwords, bank details, and private notes in an encrypted vault that stays on your device.",
   alternates: { canonical: "/" },
+  ...createSocialMetadata({
+    title: "SecureVault | Private Offline Password Manager",
+    description: "Store passwords, bank details, and private notes in an encrypted vault that stays on your device.",
+    path: "/",
+  }),
 };
 
 const steps = [

@@ -2,12 +2,18 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import SiteFooter from "@/components/website/site-footer";
 import SiteHeader from "@/components/website/site-header";
+import { createSocialMetadata } from "@/lib/metadata";
 import styles from "./contact.module.css";
 
 export const metadata: Metadata = {
   title: "Contact SecureVault | Questions, Feedback and Security Reports",
   description: "Contact SecureVault with product questions, feedback or a responsible security report. Never include passwords or private vault data.",
   alternates: { canonical: "/contact" },
+  ...createSocialMetadata({
+    title: "Contact SecureVault | Questions, Feedback and Security Reports",
+    description: "Contact SecureVault with product questions, feedback or a responsible security report. Never include passwords or private vault data.",
+    path: "/contact",
+  }),
 };
 
 const contactReasons = [

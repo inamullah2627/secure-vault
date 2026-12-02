@@ -2,12 +2,18 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import SiteFooter from "@/components/website/site-footer";
 import SiteHeader from "@/components/website/site-header";
+import { createSocialMetadata } from "@/lib/metadata";
 import styles from "../legal.module.css";
 
 export const metadata: Metadata = {
   title: "Terms and Conditions | SecureVault",
   description: "Read the terms that apply when using the SecureVault website, local password vault, password generator and security content.",
   alternates: { canonical: "/terms-and-conditions" },
+  ...createSocialMetadata({
+    title: "Terms and Conditions | SecureVault",
+    description: "Read the terms that apply when using the SecureVault website, local password vault, password generator and security content.",
+    path: "/terms-and-conditions",
+  }),
 };
 
 const sections = [

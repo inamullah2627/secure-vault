@@ -3,12 +3,18 @@ import Link from "next/link";
 import PasswordGeneratorTool from "@/components/website/password-generator-tool";
 import SiteFooter from "@/components/website/site-footer";
 import SiteHeader from "@/components/website/site-header";
+import { createSocialMetadata } from "@/lib/metadata";
 import styles from "./password-generator.module.css";
 
 export const metadata: Metadata = {
   title: "Free Secure Password Generator | SecureVault",
   description: "Create a strong random password for free. Choose the length and character types, then copy it securely from your browser.",
   alternates: { canonical: "/password-generator" },
+  ...createSocialMetadata({
+    title: "Free Secure Password Generator | SecureVault",
+    description: "Create a strong random password for free. Choose the length and character types, then copy it securely from your browser.",
+    path: "/password-generator",
+  }),
 };
 
 const tips = [

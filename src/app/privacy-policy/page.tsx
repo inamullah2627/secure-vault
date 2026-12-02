@@ -2,12 +2,18 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import SiteFooter from "@/components/website/site-footer";
 import SiteHeader from "@/components/website/site-header";
+import { createSocialMetadata } from "@/lib/metadata";
 import styles from "../legal.module.css";
 
 export const metadata: Metadata = {
   title: "Privacy Policy | SecureVault",
   description: "Read how SecureVault handles local vault data, website information, cookies, advertising services and your privacy choices.",
   alternates: { canonical: "/privacy-policy" },
+  ...createSocialMetadata({
+    title: "Privacy Policy | SecureVault",
+    description: "Read how SecureVault handles local vault data, website information, cookies, advertising services and your privacy choices.",
+    path: "/privacy-policy",
+  }),
 };
 
 const sections = [

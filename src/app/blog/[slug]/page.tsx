@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import SiteFooter from "@/components/website/site-footer";
 import SiteHeader from "@/components/website/site-header";
 import { getPublishedPost, getPublishedPosts, type BlogImage } from "@/content/blog-posts";
+import { createSocialMetadata } from "@/lib/metadata";
 import styles from "../how-to-create-a-strong-password/article.module.css";
 
 export const instant = false;
@@ -21,7 +22,15 @@ export async function generateMetadata({ params }: PageProps<"/blog/[slug]">): P
     title: post.seoTitle,
     description: post.summary,
     alternates: { canonical: `/blog/${post.slug}` },
-    openGraph: post.featuredImage ? { title: post.seoTitle, description: post.summary, images: [post.featuredImage.src] } : undefined,
+    ...createSocialMetadata({
+      title: post.seoTitle,
+      description: post.summary,
+      path: `/blog/${post.slug}`,
+      type: "article",
+      image: post.featuredImage
+        ? { url: post.featuredImage.src, alt: post.featuredImage.alt, width: 1672, height: 941 }
+        : undefined,
+    }),
   };
 }
 

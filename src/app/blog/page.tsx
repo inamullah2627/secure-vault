@@ -4,6 +4,7 @@ import Link from "next/link";
 import SiteFooter from "@/components/website/site-footer";
 import SiteHeader from "@/components/website/site-header";
 import { getPublishedPosts, type BlogImage, type BlogPost } from "@/content/blog-posts";
+import { createSocialMetadata } from "@/lib/metadata";
 import styles from "./blog.module.css";
 
 export async function generateMetadata({ searchParams }: PageProps<"/blog">): Promise<Metadata> {
@@ -15,6 +16,11 @@ export async function generateMetadata({ searchParams }: PageProps<"/blog">): Pr
     description: "Clear, practical guides about strong passwords, password managers, online privacy and staying safe online.",
     alternates: { canonical: "/blog" },
     robots: hasQueryParameters ? { index: false, follow: true } : undefined,
+    ...createSocialMetadata({
+      title: "Password Security Guides | SecureVault Blog",
+      description: "Clear, practical guides about strong passwords, password managers, online privacy and staying safe online.",
+      path: "/blog",
+    }),
   };
 }
 
