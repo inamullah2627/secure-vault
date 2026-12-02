@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 const defaultSocialImage = {
-  url: "/images/blog/securevault-password-manager-update-2026.png",
+  url: "/images/blog/securevault-password-manager-update-2026.webp",
   width: 1672,
   height: 941,
   alt: "SecureVault private offline password manager",

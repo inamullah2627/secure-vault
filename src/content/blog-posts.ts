@@ -12,7 +12,7 @@ export const blogPosts: BlogPost[] = [
     seoTitle: "Are Password Managers Safe? A Practical Security Guide",
     excerpt: "Password managers are safer than reusing passwords, but the details matter. Learn what makes an encrypted vault worthy of your trust.",
     summary: "An honest look at password manager safety, risks and the checks that build trust.", updated, author, readTime: "8 min read",
-    featuredImage: { src: "/images/blog/are-password-managers-safe.png", alt: "A secure digital password vault protected by a shield" },
+    featuredImage: { src: "/images/blog/are-password-managers-safe.webp", alt: "A secure digital password vault protected by a shield" },
     sections: [
       { id: "short-answer", title: "The short answer: yes, with the right safeguards", paragraphs: [
         "A good password manager is usually much safer than the system most people use without one: a few memorable passwords repeated across dozens of accounts. When one reused password leaks, attackers can try it on your email, shopping and social accounts within minutes.",
@@ -53,7 +53,7 @@ export const blogPosts: BlogPost[] = [
     title: "How to create a strong password: 9 practical tips", seoTitle: "How to Create a Strong Password: 9 Practical Tips",
     excerpt: "Learn how to create a strong password that is long, unique and hard to guess without relying on tricks that only look secure.",
     summary: "Nine practical ways to make strong, unique passwords for every account.", updated, author, readTime: "7 min read",
-    featuredImage: { src: "/images/blog/how-to-create-a-strong-password.png", alt: "Random password elements forming a strong protective shield" },
+    featuredImage: { src: "/images/blog/how-to-create-a-strong-password.webp", alt: "Random password elements forming a strong protective shield" },
     sections: [
       { id: "what-makes-strong", title: "What makes a password strong?", paragraphs: [
         "A strong password is long, unique and difficult to predict. Length creates more possibilities to test, uniqueness stops one breach spreading, and randomness removes clues such as names, birthdays and keyboard patterns.",
@@ -96,7 +96,7 @@ export const blogPosts: BlogPost[] = [
     title: "What is a password manager and how does it work?", seoTitle: "What Is a Password Manager and How Does It Work?",
     excerpt: "A password manager creates, encrypts and organizes unique logins. Learn how the vault works, what it protects and what it cannot do.",
     summary: "A plain-English explanation of password managers, encryption and master passwords.", updated, author, readTime: "6 min read",
-    featuredImage: { src: "/images/blog/what-is-a-password-manager.png", alt: "An encrypted vault organizing separate account credentials" },
+    featuredImage: { src: "/images/blog/what-is-a-password-manager.webp", alt: "An encrypted vault organizing separate account credentials" },
     sections: [
       { id: "definition", title: "A password manager, in plain English", paragraphs: [
         "A password manager is an encrypted vault for your logins. Instead of memorizing a different password for every website, you unlock the vault with one strong master password and retrieve the login you need.",
@@ -135,7 +135,7 @@ export const blogPosts: BlogPost[] = [
     title: "Online privacy tips: 12 simple ways to protect your data", seoTitle: "Online Privacy Tips: 12 Ways to Protect Your Data",
     excerpt: "Improve your online privacy without disappearing from the internet. These practical changes reduce tracking, exposure and unnecessary sharing.",
     summary: "Twelve realistic online privacy tips you can apply one by one.", updated, author, readTime: "8 min read",
-    featuredImage: { src: "/images/blog/online-privacy-tips.png", alt: "A laptop user protected from online trackers by a privacy shield" },
+    featuredImage: { src: "/images/blog/online-privacy-tips.webp", alt: "A laptop user protected from online trackers by a privacy shield" },
     sections: [
       { id: "realistic", title: "Online privacy is not all or nothing", paragraphs: [
         "Protecting your privacy does not mean deleting every account and throwing away your phone. It means deciding which information you share, with whom, and for how long. Small changes remove a surprising amount of exposure.",
@@ -177,7 +177,7 @@ export const blogPosts: BlogPost[] = [
     title: "Password security guide: protect every account step by step", seoTitle: "Password Security Guide: Protect Every Account",
     excerpt: "Good password security is a system, not one clever password. Secure priority accounts, stop reuse and prepare for a breach.",
     summary: "A complete password security routine for stronger accounts and faster recovery.", updated, author, readTime: "7 min read",
-    featuredImage: { src: "/images/blog/password-security-guide.png", alt: "Separate account locks protected by a central security shield" },
+    featuredImage: { src: "/images/blog/password-security-guide.webp", alt: "Separate account locks protected by a central security shield" },
     sections: [
       { id: "system", title: "Password security is a system", paragraphs: [
         "One complicated password cannot protect a digital life built on reuse. Real password security comes from layers working together: unique passwords, secure storage, multi-factor authentication and a recovery plan.",
@@ -216,7 +216,7 @@ export const blogPosts: BlogPost[] = [
     title: "SecureVault password manager update 2026: what’s new", seoTitle: "SecureVault Password Manager Update 2026: What’s New",
     excerpt: "The SecureVault 2026 update brings the private vault, password tools and security guidance into one installable experience.",
     summary: "A tour of SecureVault’s local-first vault, installable PWA and new security resources.", updated, author, readTime: "5 min read",
-    featuredImage: { src: "/images/blog/securevault-password-manager-update-2026.png", alt: "A private password vault interface receiving security improvements" },
+    featuredImage: { src: "/images/blog/securevault-password-manager-update-2026.webp", alt: "A private password vault interface receiving security improvements" },
     sections: [
       { id: "focus", title: "A more complete home for password security", paragraphs: [
         "SecureVault started with a focused job: keep passwords in an encrypted vault on your own device. The 2026 update builds a fuller experience around that core without turning it into a noisy dashboard.",
