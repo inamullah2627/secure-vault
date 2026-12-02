@@ -6,5 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
+    sitemap: "https://secure-vault-password-notes.vercel.app/sitemap.xml",
   };
 }
